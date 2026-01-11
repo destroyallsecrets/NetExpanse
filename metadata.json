@@ -1,0 +1,5 @@
+{
+  "name": "NetExpanse",
+  "description": "A terminal-based multiplayer cyberpunk incremental RPG. Explore an infinite procedural network, write scripts to infiltrate servers, and compete with other operatives in a persistent simulated economy. Based on the mechanics of Bitburner by danielyxie.",
+  "requestFramePermissions": []
+}
